@@ -7,7 +7,7 @@ public class testscript : MonoBehaviour
     // Start is called before the first frame update
     void Start()
     {
-        
+        sdsadsdsaddsadf
     }
 
     // Update is called once per frame
